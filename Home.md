@@ -4,7 +4,7 @@ mybatisgen是对mybatis generator的二次封装,在原先的mybatis generator�
 项目地址:clone 项目
 ## step1.下载源码
 
-git clone ssh://git@git.dianpingoa.com/opplatform/mybatisgen.git
+git clone https://github.com/410115973/mybatisgen.git
 
 ## step2.进入目录,执行脚本
 
